@@ -98,6 +98,21 @@ export interface CaseLink {
   href: string;
 }
 
+/** a paper, poster or talk that came out of the project */
+export interface Publication {
+  kind: "article" | "poster" | "talk";
+  title: string;
+  authors: string[];
+  /** journal / conference line, e.g. "Millenium · 2(24e), e48333" */
+  venue: string;
+  /** display date, e.g. "Nov 2026" */
+  date: string;
+  /** one sentence on what this piece covers */
+  summary?: string;
+  /** first link is the primary one (DOI, PDF …) */
+  links: CaseLink[];
+}
+
 /** the subset the landing section renders */
 export interface CaseCard {
   blurb: string;
@@ -159,6 +174,7 @@ export interface CaseStudy {
   stats?: Stat[];
   statsNote?: string;
   reality?: { intro?: string; rows: RealityRow[] };
+  publications?: Publication[];
   media?: MediaItem[];
   cta: { blurb: string };
 }

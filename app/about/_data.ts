@@ -7,6 +7,18 @@ export interface Milestone {
 
 export const milestones: Milestone[] = [
   {
+    hash: "d41e7b3",
+    date: "Nov 2026",
+    title: "Journal article — Millenium",
+    body: "\"Sensor-agnostic architecture for industrial monitoring\" — the IIoT Trace architecture, co-authored with Ricardo Correia.",
+  },
+  {
+    hash: "b8c3f25",
+    date: "Oct 2026",
+    title: "Poster — RECPAD 2026, Viseu",
+    body: "Presented \"Pattern Recognition for Asset Degradation\": training-free risk scoring and RUL estimation on the IIoT Trace platform.",
+  },
+  {
     hash: "7e2a91f",
     date: "Feb 2026 – Jun 2026",
     title: "Software Engineering Intern — STAR Institute",
