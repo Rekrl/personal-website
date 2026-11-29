@@ -233,6 +233,37 @@ const iiot: CaseStudy = {
     ],
   },
 
+  publications: [
+    {
+      kind: "article",
+      title:
+        "Sensor-agnostic architecture for industrial monitoring: canonical schema, automatic discovery and extensibility",
+      authors: ["Nuno Santos", "Ricardo Correia"],
+      venue: "Millenium — Journal of Education, Technologies, and Health · 2(24e), e48333",
+      date: "Nov 2026",
+      summary:
+        "The platform's core architecture: the canonical InfluxDB schema, the shared parser library and the JSON sensor registry behind automatic discovery, validated on three real sensors plus a 16-type simulation.",
+      links: [
+        { label: "doi", href: "https://doi.org/10.29352/mill0224e.48333" },
+        { label: "pdf (pt)", href: "https://revistas.rcaap.pt/millenium/article/view/48333/33391" },
+      ],
+    },
+    {
+      kind: "poster",
+      title:
+        "Pattern Recognition for Asset Degradation: composite risk scoring, health-state classification and RUL estimation in a low-cost IIoT platform",
+      authors: ["Nuno Santos", "Ricardo Correia"],
+      venue: "RECPAD 2026 — 32nd Portuguese Conference on Pattern Recognition · Viseu",
+      date: "Oct 2026",
+      summary:
+        "The analytics side: vibration, phase-current and temperature fused into one training-free risk score mapped onto ISO 10816 health zones, with fault injection on STAR Institute's CNC (a spike caught end-to-end in ~80 s) and a closed-form RUL estimate.",
+      links: [
+        { label: "poster", href: "/projects/iiot-trace/recpad2026-poster.pdf" },
+        { label: "full paper", href: "https://doi.org/10.5281/zenodo.23418461" },
+      ],
+    },
+  ],
+
   media: [
     {
       kind: "youtube",
@@ -268,7 +299,7 @@ const iiot: CaseStudy = {
 
   cta: {
     blurb:
-      "Built solo, end to end — firmware, ingestion pipeline, analysis service and dashboard — as a final-year Computer Engineering project. It also produced a scientific article, submitted to the Millenium journal.",
+      "Built solo, end to end — firmware, ingestion pipeline, analysis service and dashboard — as a final-year Computer Engineering project. It went on to produce an article in the Millenium journal and a poster at RECPAD 2026.",
   },
 };
 

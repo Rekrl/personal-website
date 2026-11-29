@@ -8,6 +8,7 @@ import CaseDecisions from "./CaseDecisions";
 import CaseStack from "./CaseStack";
 import CaseStats from "./CaseStats";
 import CaseReality from "./CaseReality";
+import CasePublications from "./CasePublications";
 import CaseMedia from "./CaseMedia";
 import CaseCta from "./CaseCta";
 
@@ -17,6 +18,9 @@ import CaseCta from "./CaseCta";
 export default function CaseStudyPage({ study }: { study: CaseStudy }) {
   const hasStats = Boolean(study.stats && study.stats.length > 0);
   const hasReality = Boolean(study.reality && study.reality.rows.length > 0);
+  const hasPublications = Boolean(
+    study.publications && study.publications.length > 0,
+  );
   const hasMedia = Boolean(study.media && study.media.length > 0);
 
   const numbered = [
@@ -26,6 +30,7 @@ export default function CaseStudyPage({ study }: { study: CaseStudy }) {
     "stack",
     ...(hasStats ? ["stats"] : []),
     ...(hasReality ? ["reality"] : []),
+    ...(hasPublications ? ["publications"] : []),
     ...(hasMedia ? ["media"] : []),
   ];
   const n = (key: string) => {
@@ -60,6 +65,13 @@ export default function CaseStudyPage({ study }: { study: CaseStudy }) {
       )}
       {hasReality && (
         <CaseReality n={n("reality")} reality={study.reality!} accent={study.accent} />
+      )}
+      {hasPublications && (
+        <CasePublications
+          n={n("publications")}
+          publications={study.publications!}
+          accent={study.accent}
+        />
       )}
       {hasMedia && <CaseMedia n={n("media")} media={study.media!} />}
       <CaseCta blurb={study.cta.blurb} links={study.links} />
